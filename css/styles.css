@@ -178,6 +178,30 @@ a:hover {
   color: #fff;
 }
 
+.tab-count {
+  display: inline-flex;
+  min-width: 1.4rem;
+  justify-content: center;
+  margin-left: 4px;
+  padding: 0 6px;
+  border-radius: 999px;
+  background: rgba(27, 54, 93, 0.1);
+  font-size: 0.78rem;
+}
+
+.tab[aria-selected="true"] .tab-count {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.rule-banner {
+  margin: 18px 0 0;
+  background: var(--soft-navy);
+  border-left: 5px solid var(--navy);
+  border-radius: 0 12px 12px 0;
+  padding: 14px 16px;
+  color: var(--navy);
+}
+
 .tab:focus-visible,
 .button:focus-visible,
 .search-input:focus-visible {
@@ -195,6 +219,35 @@ a:hover {
   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
   gap: 16px;
   padding-bottom: 40px;
+}
+
+.card-grid.escrow-list {
+  grid-template-columns: 1fr;
+}
+
+.number-pill {
+  background: var(--navy);
+  color: #fff;
+}
+
+.timing-pill {
+  background: var(--soft-navy);
+}
+
+.approved-wording {
+  color: var(--ink) !important;
+  background: var(--cream);
+  border-radius: 12px;
+  padding: 12px 14px;
+  white-space: pre-wrap;
+}
+
+.processor-note {
+  font-size: 0.95rem;
+}
+
+.copy-wording {
+  align-self: flex-start;
 }
 
 .card {
