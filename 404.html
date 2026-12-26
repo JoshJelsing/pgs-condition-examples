@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Page not found | PGS Home Loans</title>
+    <script>
+      (function () {
+        var base =
+          location.pathname.indexOf("/pgs-condition-examples") === 0
+            ? "/pgs-condition-examples/"
+            : "/";
+        document.write('<link rel="icon" href="' + base + 'assets/favicon.png" />');
+        document.write('<link rel="stylesheet" href="' + base + 'css/styles.css" />');
+        window.PGS_404_BASE = base;
+      })();
+    </script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" id="home-link" href="./">
+          <img id="logo" src="assets/pgs-logo-white.png" alt="PGS Home Loans" />
+        </a>
+        <div class="header-meta">
+          Josh Jelsing, NMLS #296707<br />
+          <a href="mailto:josh@pgshomeloans.com">josh@pgshomeloans.com</a>
+        </div>
+      </div>
+    </header>
+    <main class="wrap">
+      <div class="page-hero">
+        <h1>Page not found</h1>
+        <p class="lead">That page is not on this site. Go back to the example list and search again.</p>
+        <p><a class="button" id="back-link" href="./">Back to examples</a></p>
+      </div>
+    </main>
+    <footer class="site-footer">
+      <div class="wrap fine-print">
+        PGS Home Loans, Inc. Company NMLS #1665909. Josh Jelsing NMLS #296707.
+      </div>
+    </footer>
+    <script>
+      (function () {
+        var base = window.PGS_404_BASE || "./";
+        document.getElementById("home-link").href = base;
+        document.getElementById("back-link").href = base;
+        document.getElementById("logo").src = base + "assets/pgs-logo-white.png";
+      })();
+    </script>
+  </body>
+</html>
