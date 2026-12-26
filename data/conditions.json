@@ -1,0 +1,101 @@
+{
+  "site": {
+    "name": "PGS Home Loans Condition Examples",
+    "company": "PGS Home Loans, Inc.",
+    "companyNmls": "1665909",
+    "loanOfficer": "Josh Jelsing",
+    "loanOfficerNmls": "296707",
+    "email": "josh@pgshomeloans.com",
+    "phone": "(858) 442-9667",
+    "basePath": "/pgs-condition-examples/"
+  },
+  "parties": [
+    {
+      "id": "borrower",
+      "label": "Borrower",
+      "blurb": "Items the borrower usually sends."
+    },
+    {
+      "id": "title-escrow",
+      "label": "Title & Escrow",
+      "blurb": "Items title and escrow usually handle."
+    },
+    {
+      "id": "agents",
+      "label": "Real Estate Agents",
+      "blurb": "Items the real estate agents usually handle."
+    }
+  ],
+  "conditions": [
+    {
+      "id": "account-summary-transaction-history",
+      "slug": "account-summary-transaction-history",
+      "title": "Account summary and transaction history",
+      "shortTitle": "Bank account history",
+      "parties": ["borrower"],
+      "summary": "Send a PDF of your account summary and 60 days of transaction history. Screenshots will not work.",
+      "keywords": [
+        "bank",
+        "statement",
+        "account summary",
+        "transaction history",
+        "assets",
+        "checking",
+        "savings",
+        "pdf",
+        "60 days",
+        "running balance"
+      ],
+      "page": "examples/account-summary-transaction-history/",
+      "pdf": "pdfs/example-account-summary-transaction-history.pdf",
+      "pdfLabel": "Download sample bank statement PDF",
+      "video": {
+        "title": "How to print your account summary and transaction history as a PDF",
+        "status": "coming-soon"
+      }
+    },
+    {
+      "id": "corporate-tax-return-1120s",
+      "slug": "corporate-tax-return-1120s",
+      "title": "Business tax return (Form 1120S)",
+      "shortTitle": "S corporation tax return",
+      "parties": ["borrower"],
+      "summary": "Send the full signed Form 1120S, including every page and every schedule.",
+      "keywords": [
+        "1120s",
+        "1120",
+        "s corp",
+        "s corporation",
+        "business tax",
+        "k-1",
+        "tax return",
+        "self employed"
+      ],
+      "page": "examples/corporate-tax-return-1120s/",
+      "pdf": "pdfs/example-form-1120s.pdf",
+      "pdfLabel": "Download sample Form 1120S PDF",
+      "video": null
+    },
+    {
+      "id": "title-vesting-form",
+      "slug": "title-vesting-form",
+      "title": "Title vesting form",
+      "shortTitle": "How you will hold title",
+      "parties": ["borrower", "title-escrow"],
+      "summary": "Confirm how your name and ownership will appear on the title to your home.",
+      "keywords": [
+        "vesting",
+        "title",
+        "joint tenants",
+        "trust",
+        "community property",
+        "escrow",
+        "ownership"
+      ],
+      "page": "examples/title-vesting-form/",
+      "pdf": "pdfs/pgs-title-vesting-form.pdf",
+      "pdfLabel": "Download fillable Title Vesting Form PDF",
+      "video": null
+    }
+  ]
+}
