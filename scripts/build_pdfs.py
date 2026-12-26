@@ -794,10 +794,12 @@ def main() -> None:
     vesting = PDF_DIR / "pgs-title-vesting-form.pdf"
     build_bank_statement(bank)
     build_1120s(tax)
-    build_vesting_form(vesting)
     print(f"Wrote {bank}")
     print(f"Wrote {tax}")
-    print(f"Wrote {vesting}")
+    print(
+        "Skipped vesting PDF rebuild. The site uses the Josh-approved fillable file at "
+        f"{vesting}."
+    )
 
 
 if __name__ == "__main__":

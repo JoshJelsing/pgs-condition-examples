@@ -9,6 +9,7 @@
     "phone": "(858) 442-9667",
     "basePath": "/pgs-condition-examples/"
   },
+  "titleEscrowSendingRule": "Combined email rule: Lump active Title & Escrow asks into one email to the title and escrow company (pull contacts from ARIVE and the processor email inbox). Never send these to the borrower. #8 goes out after the loan funds.",
   "parties": [
     {
       "id": "borrower",
@@ -81,7 +82,7 @@
       "slug": "title-vesting-form",
       "title": "Title vesting form",
       "shortTitle": "How you will hold title",
-      "parties": ["borrower", "title-escrow"],
+      "parties": ["borrower"],
       "summary": "Confirm how your name and ownership will appear on the title to your home.",
       "keywords": [
         "vesting",
@@ -96,6 +97,96 @@
       "pdf": "pdfs/pgs-title-vesting-form.pdf",
       "pdfLabel": "Download fillable Title Vesting Form PDF",
       "video": null
+    },
+    {
+      "id": "te-1-escrow-fees",
+      "number": 1,
+      "title": "Escrow / settlement agent contact + fees",
+      "parties": ["title-escrow"],
+      "wording": "Please open title & escrow for this file. Please send the title & escrow fees as soon as you can, on a rush if possible. Please also send the estimated settlement statement for the buyer and seller side (borrower side on a refinance). These fees will go on the disclosures, so please be as accurate as possible. Please also confirm the settlement agent's company name, address, state license number and contact name.",
+      "timing": "",
+      "notes": "",
+      "keywords": ["escrow", "settlement", "fees", "estimated settlement statement", "license"]
+    },
+    {
+      "id": "te-2-wire-cpl",
+      "number": 2,
+      "title": "Wire instructions / closing protection letter",
+      "parties": ["title-escrow"],
+      "wording": "Please send your wire instructions and the CPL (Mortgagee Clause below).",
+      "timing": "",
+      "notes": "",
+      "keywords": ["wire", "cpl", "closing protection letter", "mortgagee clause"]
+    },
+    {
+      "id": "te-5-title-vesting-escrow",
+      "number": 5,
+      "title": "Title vesting confirmation",
+      "parties": ["title-escrow"],
+      "wording": "Please confirm the exact title vesting for this file and send the vesting amendment (or confirm there is no change to current vesting on a refinance). If the property is in a trust or will close in a trust, please let us know what trust documents are needed.",
+      "timing": "Initial approval / escrow check",
+      "notes": "Escrow side of Title Vesting (borrower gets the borrower wording + fillable vesting form automatically at initial approval).",
+      "keywords": ["vesting", "vesting amendment", "trust", "refinance"]
+    },
+    {
+      "id": "te-6-payoff-demand",
+      "number": 6,
+      "title": "Payoff demand / statement",
+      "parties": ["title-escrow"],
+      "wording": "Please order and send the current payoff statement for every mortgage, HELOC, HELOAN, or other lien being paid off at closing (current statement(s) attached). Please make sure the payoff is good through closing, or let us know right away if an updated payoff or release is needed.",
+      "timing": "",
+      "notes": "Internal condition. Never ask the borrower for a payoff demand. Escrow orders the payoff directly. On a refinance: first check Dropbox folder, processor email, and ARIVE for the current mortgage statement, HELOC statement, and/or HELOAN statement (all liens on the property). If found, send to escrow to order payoffs. Only if a statement is missing, ask the borrower for a copy of that statement.",
+      "keywords": ["payoff", "heloc", "heloan", "lien", "refinance"]
+    },
+    {
+      "id": "te-7-prelim-title",
+      "number": 7,
+      "title": "Preliminary title report / title commitment",
+      "parties": ["title-escrow"],
+      "wording": "Please send the preliminary title report (title commitment) along with a 12-month chain of title (24-month if required by the lender), tax certification, and the proposed insured letter showing the lender name and exact loan amount. If the property is currently held in a trust, please let us know right away and send a blank vesting form or tell us what trust documents are needed.",
+      "timing": "",
+      "notes": "Internal to processing and title/escrow only. Never sent to the borrower.",
+      "keywords": ["prelim", "title report", "title commitment", "chain of title", "proposed insured"]
+    },
+    {
+      "id": "te-8-certified-docs",
+      "number": 8,
+      "title": "Certified copy of fully executed documents",
+      "parties": ["title-escrow"],
+      "wording": "Please send certified copies of the fully signed closing documents, including the Grant Deed (or Interspousal Transfer Deed, if applicable), Note, Deed of Trust, and the final certified closing/settlement statement, along with a copy of the broker commission wire receipt.",
+      "timing": "End of transaction / after loan funds",
+      "notes": "Internal to processing and title/escrow only (never sent to the borrower). Email goes to title/escrow at the end of the transaction, since these can only be sent after the loan is funded.",
+      "keywords": ["certified", "grant deed", "note", "deed of trust", "closing statement", "wire receipt"]
+    },
+    {
+      "id": "te-9-survey-legal",
+      "number": 9,
+      "title": "Survey / legal description / plat",
+      "parties": ["title-escrow"],
+      "wording": "Please send the plat map, survey (if applicable), and full legal description for the property. If an ALTA-9 endorsement is needed instead of a survey, please include that with the title package.",
+      "timing": "",
+      "notes": "Internal to processing and title/escrow only. Goes to the title company, never to the borrower.",
+      "keywords": ["survey", "plat", "legal description", "alta-9"]
+    },
+    {
+      "id": "te-10-tax-cert",
+      "number": 10,
+      "title": "Property tax bill / tax certificate",
+      "parties": ["title-escrow"],
+      "wording": "Please send the tax certification (tax cert) and current property tax bill showing the annual property taxes, due dates, and whether any taxes or special assessments are currently unpaid or delinquent.",
+      "timing": "",
+      "notes": "Internal to processing and title/escrow only (never sent to the borrower). Lumped into the combined Title & Escrow email; pull contacts from ARIVE and the processor email inbox.",
+      "keywords": ["tax cert", "property tax", "tax bill", "assessments"]
+    },
+    {
+      "id": "te-11-subordination",
+      "number": 11,
+      "title": "Subordination agreement on existing lien",
+      "parties": ["title-escrow"],
+      "wording": "Please confirm if there are any existing liens, second mortgages, HELOCs, or solar UCC filings staying on title. If a lien or solar UCC needs to be subordinated or terminated, please send copies of the recorded documents and start the subordination (or termination) request right away, since these can take extra time to approve.",
+      "timing": "During the loan process",
+      "notes": "Internal to processing and title/escrow only (never sent to the borrower). Lumped into the combined Title & Escrow email during the loan process; pull contacts from ARIVE and the processor email inbox.",
+      "keywords": ["subordination", "lien", "heloc", "solar", "ucc"]
     }
   ]
 }

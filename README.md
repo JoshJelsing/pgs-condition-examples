@@ -10,6 +10,7 @@ Live site: [https://joshjelsing.github.io/pgs-condition-examples/](https://joshj
 - Account summary and transaction history example, with a sample PDF and an 8-step checklist
 - Business tax return (Form 1120S) example, with a 2-page sample PDF
 - Title vesting form, with Josh's approved wording, a fillable PDF, and the vesting guide on the page
+- Title & Escrow tab with the 9 approved escrow conditions, exact wording, timing, processor notes, and a Copy wording button
 
 Sample PDFs use example data only. They are not real client records.
 
@@ -24,11 +25,13 @@ Sample PDFs use example data only. They are not real client records.
    - `video` can stay `null`, or use `{ "title": "...", "status": "coming-soon" }`
 4. Commit and push to `main`. GitHub Pages will publish the update.
 
-To rebuild the sample PDFs:
+To rebuild the sample bank and tax PDFs:
 
 ```bash
 python3 scripts/build_pdfs.py
 ```
+
+Do not rebuild `pdfs/pgs-title-vesting-form.pdf`. That file is the Josh-approved fillable vesting form and must stay byte-for-byte the same.
 
 ## Preview locally
 
